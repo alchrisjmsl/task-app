@@ -43,5 +43,12 @@
                 {{ __('Log in') }}
             </x-primary-button>
         </div>
+
+        <div class="flex items-center justify-end mt-5">
+            <a href="/register" class="text-sm text-blue-500 underline">
+                Don't have an account? Register
+            </a>
+        </div>
+        
     </form>
 </x-guest-layout>
